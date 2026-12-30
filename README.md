@@ -1,5 +1,7 @@
 # Natours
 
+**Live demo:** https://ziadhanii.github.io/Natours/
+
 A static landing page for **Natours** ("Exciting tours for adventurous people"), featuring a full-bleed hero header and custom typography.
 
 ## Technologies Used
