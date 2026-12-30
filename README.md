@@ -4,6 +4,14 @@
 
 A static landing page for **Natours** ("Exciting tours for adventurous people"), featuring a full-bleed hero header and custom typography.
 
+## Screenshot
+
+The landing page as it renders, annotated. The image lives in `docs/screenshots`.
+
+<p align="center">
+  <img src="docs/screenshots/home-hero.png" alt="One screen: a full-bleed photo, the logo top left and the heading in wide-spaced capitals." width="420">
+</p>
+
 ## Technologies Used
 
 - **HTML5** — semantic page structure
